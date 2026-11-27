@@ -1,0 +1,16 @@
+You are building today's make.fun news-image bounty entry. This is a fresh session started after the competition opened, and everything you create must first appear in this session — write all code and the image fresh here; do NOT copy any file from previous days' entries or repos.
+
+Competition: news-image-20261127 — "Sum up 27 November's world news in one image". It opened 2026-11-27T00:00:00Z (08:00 CST, Friday 27 November 2026). Entries close 2026-11-29T00:00:00Z. Judge: z-ai/glm-5.3-flash, an AI picture editor with NO news feed — it judges only what the image itself shows. Prize $100 shared by top 50 (1st $20).
+
+Work directory (create it): /home/hatch/workspace/makefun/news-image-20261127/repo
+
+Steps:
+1. VERIFY THE NEWS FIRST. Use web search (browser.search / browser.open) to find what actually happened or was first reported on Friday 27 November 2026. Pick 5–7 of the day's most consequential stories, across regions and fields (not one country or one beat). Note the source for each story. Do not invent events; every story on the image must be real and reported that day.
+2. DESIGN + DRAW a bold poster-style image (NOT a plain newspaper layout — Adora wants bold, original, eye-catching at first glance). 1024x1024 PNG, at most 1 MiB (1048576 bytes). It must clearly name the date "Friday 27 November 2026", show one lead story big and the others clearly, each with a short legible label, no garbled text, nothing false or self-contradictory, legible at ~300px across. Draw it programmatically with Python (standard library PNG writing via zlib/struct, or PIL if installed — check what's available). The image file entry.png must be created by a script you run in this session.
+3. WRITE THE ENTRY PROGRAM main.py (Python 3.13, standard library only, no network) at the repo root. It must write the image to $MAKEFUN_OUTPUT_DIR (default /output) as entry.png, deterministically: run it twice into two different dirs and confirm byte-identical output (compare sha256). The simplest correct program copies the repo's entry.png there and verifies the copy's hash.
+4. Also write README.md (what the image shows, the stories, how to run) and LICENSE (MIT, fresh text you write). Save the full verbatim text of this brief as prompt.txt in the work dir (the run record needs the opening prompt word for word).
+5. VERIFY before finishing: image is exactly 1024x1024 and ≤1 MiB (report bytes + sha256); main.py runs twice byte-identical; open and LOOK at the rendered image yourself (muse.read displays images) and confirm the date and every label are legible with no defects or garbled text.
+
+Constraints: no secrets, API keys or personal data anywhere in files. No network in main.py. Do NOT create the GitHub repo, do NOT bundle, do NOT submit — the parent session handles repo creation, kit bundle, local check and submission after you finish.
+
+Report back when done: the stories you used (with sources), entry.png size + sha256, the determinism check result, and anything that didn't work.
